@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:51:00 +0530
-title: A blueprint for 120,000 protected qubits on one silicon chip
-dek: A new architecture arranges silicon spin qubits like a city of memory blocks, shuttle lanes and junctions. It's a design study; nobody has built it.
+title: "A blueprint for 120,000 protected qubits on one silicon chip"
+dek: "A new architecture arranges silicon spin qubits like a city of memory blocks, shuttle lanes and junctions. It's a design study; nobody has built it."
 topic: Quantum
 format: paper
 review_status: preprint

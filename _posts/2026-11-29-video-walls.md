@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:54:00 +0530
-title: AI video worlds let you walk through walls, though the AI knows better
-dek: Video world models routinely pass through obstacles. Their hidden states already predict it, and a tiny add-on cuts pass-throughs from 74% to 16%.
+title: "AI video worlds let you walk through walls, though the AI knows better"
+dek: "Video world models routinely pass through obstacles. Their hidden states already predict it, and a tiny add-on cuts pass-throughs from 74% to 16%."
 topic: AI
 format: paper
 review_status: preprint

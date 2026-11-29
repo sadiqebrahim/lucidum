@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:48:00 +0530
-title: Flipping 68 bits can booby-trap a robot's brain
-dek: FlipVLA plants a backdoor in robot models without retraining: a few flipped memory bits make the robot fail whenever one chosen object is in view.
+title: "Flipping 68 bits can booby-trap a robot's brain"
+dek: "FlipVLA plants a backdoor in robot models without retraining: a few flipped memory bits make the robot fail whenever one chosen object is in view."
 topic: Hardware
 format: paper
 review_status: preprint

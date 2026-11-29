@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:42:00 +0530
-title: AI agents guess before they're sure. Paying them for evidence fixes it
-dek: Reinforcement Learning with Verifiable Beliefs rewards agents for looking while several answers remain possible, and for committing once the evidence is enough.
+title: "AI agents guess before they're sure. Paying them for evidence fixes it"
+dek: "Reinforcement Learning with Verifiable Beliefs rewards agents for looking while several answers remain possible, and for committing once the evidence is enough."
 topic: AI
 format: paper
 review_status: preprint

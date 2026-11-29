@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:33:00 +0530
-title: Did an AI help quantize gravity? What the new paper actually shows
-dek: A physicist at OpenAI says months of work with GPT-6 Astra helped him build a quantum theory of gravity on light cones. Here's what it claims, and what it doesn't.
+title: "Did an AI help quantize gravity? What the new paper actually shows"
+dek: "A physicist at OpenAI says months of work with GPT-6 Astra helped him build a quantum theory of gravity on light cones. Here's what it claims, and what it doesn't."
 topic: Physics
 format: paper
 review_status: preprint

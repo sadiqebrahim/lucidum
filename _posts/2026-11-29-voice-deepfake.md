@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:57:00 +0530
-title: A cloned-voice detector that runs on a 1.7-watt chip
-dek: SWIFT spots audio deepfakes from the high-frequency noise voice generators leave behind, using whole-number maths that fits on a small FPGA.
+title: "A cloned-voice detector that runs on a 1.7-watt chip"
+dek: "SWIFT spots audio deepfakes from the high-frequency noise voice generators leave behind, using whole-number maths that fits on a small FPGA."
 topic: Hardware
 format: paper
 review_status: preprint

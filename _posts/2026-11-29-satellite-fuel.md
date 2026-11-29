@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:39:00 +0530
-title: Fake a satellite after stealing its keys, and you run out of fuel
-dek: OrbitLock uses orbital mechanics as a password: an impostor blocking a laser link must thrust nonstop, and a CubeSat runs dry in about four days.
+title: "Fake a satellite after stealing its keys, and you run out of fuel"
+dek: "OrbitLock uses orbital mechanics as a password: an impostor blocking a laser link must thrust nonstop, and a CubeSat runs dry in about four days."
 topic: Space
 format: paper
 review_status: preprint

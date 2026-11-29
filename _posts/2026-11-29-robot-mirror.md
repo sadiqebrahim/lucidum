@@ -1,7 +1,7 @@
 ---
 date: 2026-11-29 16:30:00 +0530
-title: Robots fail the mirror test, reaching for reflections that aren't there
-dek: A new benchmark adds mirrors to robot tasks. Every mirror setup lowered success for five robot brains, and the failures weren't just collisions.
+title: "Robots fail the mirror test, reaching for reflections that aren't there"
+dek: "A new benchmark adds mirrors to robot tasks. Every mirror setup lowered success for five robot brains, and the failures weren't just collisions."
 topic: Robotics
 format: paper
 review_status: preprint
