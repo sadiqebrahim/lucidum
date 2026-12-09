@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:19:00 +0530
+date: 2026-12-09 13:19:00 +0530
 title: "Princeton grew a computer from living brain cells, in 3D"
 dek: "Tens of thousands of neurons grew through a mesh of wires and electrodes, and learned to tell pulse patterns apart."
 topic: Neurotech

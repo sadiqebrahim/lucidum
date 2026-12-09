@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:25:00 +0530
+date: 2026-12-09 13:25:00 +0530
 title: "A palladium membrane snaps the bond that makes PFAS forever"
 dek: "Hydrogen, split on palladium, stripped fluorine from six regulated forever chemicals over 58 days."
 topic: Chemistry

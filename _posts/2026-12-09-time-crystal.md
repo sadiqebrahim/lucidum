@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:31:00 +0530
+date: 2026-12-09 13:31:00 +0530
 title: "A ring that spins in its lowest-energy state: a new time crystal proposal"
 dek: "Quantum fluctuations could give a ring a negative moment of inertia, so that standing still costs more energy than turning."
 topic: Physics

@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:37:00 +0530
+date: 2026-12-09 13:37:00 +0530
 title: "Electrons trapped by their own waves, in a metal, for the first time"
 dek: "A century-old prediction, seen with light, now shows up around tiny flaws in a metal that peels into sheets."
 topic: Materials

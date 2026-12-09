@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:34:00 +0530
+date: 2026-12-09 13:34:00 +0530
 title: "An open AI finished Cyberpunk 2077 by watching the screen and pressing keys"
 dek: "Lumine 2 plays from pixels to keyboard and mouse, in real time, and completed full storylines, including one it never trained on."
 topic: AI

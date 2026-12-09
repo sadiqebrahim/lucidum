@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:10:00 +0530
+date: 2026-12-09 13:10:00 +0530
 title: "A claimed proof of the Riemann hypothesis, and why your padlock is still safe"
 dek: "A computer-checked proof written with Claude may settle the most famous question about primes. It doesn't break RSA, but it does firm up one prime test."
 topic: Maths

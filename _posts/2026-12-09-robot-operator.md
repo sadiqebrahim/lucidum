@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:28:00 +0530
+date: 2026-12-09 13:28:00 +0530
 title: "Humanoid robot data can tell who trained it, 97 times in 100"
 dek: "Mapping a person's motion onto a robot removes their body shape, but not the rhythm of how they move."
 topic: Robotics

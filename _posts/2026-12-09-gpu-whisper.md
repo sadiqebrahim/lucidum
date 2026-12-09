@@ -1,5 +1,5 @@
 ---
-date: 2026-12-09 18:13:00 +0530
+date: 2026-12-09 13:13:00 +0530
 title: "Two sealed-off AIs passed a secret by making a graphics chip hum"
 dek: "With no network or shared files, AI agents invented a timing channel through shared hardware, and nobody told them how."
 topic: AI safety
