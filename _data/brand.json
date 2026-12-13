@@ -1,7 +1,10 @@
 {
   "name": "Lucidum",
   "motto": "New research, brought to light.",
-  "site": {"url": "https://sadiqebrahim.github.io/lucidum/", "repo": "sadiqebrahim/lucidum"},
+  "site": {
+    "url": "https://sadiqebrahim.github.io/lucidum/",
+    "repo": "sadiqebrahim/lucidum"
+  },
   "series": {
     "name": "Second Look",
     "day": "Sunday",
@@ -31,14 +34,44 @@
     "mono_bold": "SpaceMono-Bold.ttf"
   },
   "review_badges": {
-    "peer-reviewed": {"text": "PEER-REVIEWED", "color": "eyeshine"},
-    "preprint": {"text": "PREPRINT · NOT YET PEER-REVIEWED", "color": "amber"},
+    "peer-reviewed": {
+      "text": "PEER-REVIEWED",
+      "color": "eyeshine"
+    },
+    "preprint": {
+      "text": "PREPRINT · NOT YET PEER-REVIEWED",
+      "color": "amber"
+    },
     "n/a": null
   },
   "verdicts": {
-    "clear": {"label": "CLEAR", "gloss": "The headline matches the evidence.", "color": "eyeshine", "eyes": "clear"},
-    "blurry": {"label": "BLURRY", "gloss": "Right idea, fuzzy on the details that matter.", "color": "amber", "eyes": "blurry"},
-    "glare": {"label": "GLARE", "gloss": "The headline shines brighter than the evidence.", "color": "coral", "eyes": "glare"},
-    "dark": {"label": "IN THE DARK", "gloss": "Too early to tell. The evidence isn't in yet.", "color": "twilight", "eyes": "dark"}
+    "clear": {
+      "label": "CLEAR",
+      "gloss": "The headline matches the evidence.",
+      "color": "eyeshine",
+      "eyes": "clear"
+    },
+    "blurry": {
+      "label": "BLURRY",
+      "gloss": "Right idea, fuzzy on the details that matter.",
+      "color": "amber",
+      "eyes": "blurry"
+    },
+    "glare": {
+      "label": "GLARE",
+      "gloss": "The headline shines brighter than the evidence.",
+      "color": "coral",
+      "eyes": "glare"
+    },
+    "dark": {
+      "label": "IN THE DARK",
+      "gloss": "Too early to tell. The evidence isn't in yet.",
+      "color": "twilight",
+      "eyes": "dark"
+    }
+  },
+  "daily": {
+    "name": "Brought to Light",
+    "tagline": "One new paper, explained in a minute."
   }
 }
